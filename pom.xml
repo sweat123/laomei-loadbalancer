@@ -12,7 +12,6 @@
 	<groupId>com.laomei.service</groupId>
 	<artifactId>loadbalancer</artifactId>
 	<version>1.0.0</version>
-	<packaging>pom</packaging>
 
 	<name>loadbalancer</name>
 
